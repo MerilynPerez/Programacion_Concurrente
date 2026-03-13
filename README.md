@@ -1,6 +1,6 @@
-# 🔁 Algoritmos Recursivos con Programación Concurrente
+# Algoritmos Recursivos con Programación Concurrente
 
-## 📌 Descripción del Problema
+## Descripción del Problema
 
 Este proyecto implementa **cuatro algoritmos recursivos clásicos** combinados con **programación concurrente** para demostrar cómo la paralelización puede mejorar el rendimiento de problemas computacionalmente intensivos.
 
@@ -15,7 +15,7 @@ Este proyecto implementa **cuatro algoritmos recursivos clásicos** combinados c
 
 ---
 
-## 🧠 Conceptos Clave
+## Conceptos Clave
 
 ### Recursión
 Una función es recursiva cuando **se llama a sí misma** para resolver subproblemas más pequeños. Requiere:
@@ -29,7 +29,7 @@ La concurrencia permite ejecutar múltiples tareas **"al mismo tiempo"** (o de m
 
 ---
 
-## 🚀 Cómo Ejecutar el Programa
+## Cómo Ejecutar el Programa
 
 ### Requisitos
 - Python 3.8 o superior
@@ -49,13 +49,12 @@ El programa mostrará:
 
 ---
 
-## 📂 Estructura del Repositorio
+## Estructura del Repositorio
 
 ```
 proyecto_recursion_concurrencia/
 │
 ├── main.py              # Código principal con todos los algoritmos
-├── investigacion.docx   # Trabajo de investigación: Programación Concurrente
 └── README.md            # Este archivo
 ```
 
@@ -87,18 +86,9 @@ proyecto_recursion_concurrencia/
 - **Complejidad**: O(log n).
 
 ---
+## Autor
 
-## 🎥 Video Demostrativo
-
-> **Enlace:** [YouTube - Demostración del Programa](https://www.youtube.com/watch?v=ENLACE_AQUI)
->
-> El video muestra la ejecución completa del programa, explicando cada sección y los resultados obtenidos.
-
----
-
-## 👨‍💻 Autor
-
-- **Nombre:** [Tu Nombre]
-- **Matrícula:** [Tu Matrícula]  
-- **Asignatura:** Programación — Algoritmos Recursivos y Programación Concurrente
-- **Fecha:** 2025
+- **Nombre:** [Merilyn Perez]
+- **Matrícula:** [25-0450]  
+- **Asignatura:** Programación en tiempo real
+- **Fecha:** 2026
