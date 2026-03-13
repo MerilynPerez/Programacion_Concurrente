@@ -60,7 +60,7 @@ proyecto_recursion_concurrencia/
 
 ---
 
-## 🔍 Algoritmos en Detalle
+## Algoritmos en Detalle
 
 ### 1. Fibonacci Recursivo
 - **Problema**: Calcular el n-ésimo número de Fibonacci.
