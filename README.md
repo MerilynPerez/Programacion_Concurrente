@@ -88,7 +88,7 @@ proyecto_recursion_concurrencia/
 ---
 
 ## Video de YouTube: 
-https://github.com/MerilynPerez/Programacion_Concurrente
+https://youtu.be/PSf2ATNcDUk 
 
 ---
 ## Autor
