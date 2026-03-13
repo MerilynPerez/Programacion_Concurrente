@@ -86,6 +86,11 @@ proyecto_recursion_concurrencia/
 - **Complejidad**: O(log n).
 
 ---
+
+## Video de YouTube: 
+https://github.com/MerilynPerez/Programacion_Concurrente
+
+---
 ## Autor
 
 - **Nombre:** [Merilyn Perez]
